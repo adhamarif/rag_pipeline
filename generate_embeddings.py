@@ -84,8 +84,8 @@ def get_collection(db_path: str, collection_name: str) -> Collection:
     return client.get_or_create_collection(
         name=collection_name,
         embedding_function=OllamaEmbedder(),
+        metadata={"hnsw:space": "cosine"},
     )
-
 
 def store_embeddings(collection: Collection, source: str, chunks: list[str]) -> None:
     """Upsert chunks with metadata into the collection."""
