@@ -1,0 +1,11 @@
+[project]
+name = "embeddings-model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.5",
+    "ollama>=0.6.1",
+    "pymupdf>=1.27.2",
+]
